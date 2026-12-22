@@ -1,0 +1,26 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>
+      Figuras Geometricas
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-item>
+    <ion-select label="Figura geométrica" placeholder="Escoja una figura" (ionChange)="onFiguraChange($event)">
+      <ion-select-option value="circulo">Círculo</ion-select-option>
+      <ion-select-option value="triangulo">Triángulo</ion-select-option>
+    </ion-select>
+  </ion-item>
+
+  <!-- Renderizado condicional con la sintaxis moderna de Angular -->
+  @if (figuraSeleccionada === 'circulo') {
+  <app-circulo></app-circulo>
+  }
+
+  @if (figuraSeleccionada === 'triangulo') {
+  <app-triangulo></app-triangulo>
+  }
+
+</ion-content>
