@@ -19,7 +19,7 @@ export class HomePage {
 
   constructor() {}
 
-  onFiguraChange(event: any) {
+  onFiguraChange(event: any): void {
     // const selectedFigura = event.detail.value;
     this.figuraSeleccionada = event.detail.value;
 

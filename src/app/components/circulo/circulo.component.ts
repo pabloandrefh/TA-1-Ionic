@@ -1,16 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import {
-  IonCard,
-  IonCardHeader,
-  IonCardTitle,
-  IonInput,
-  IonItem,
-  IonCardSubtitle,
-  IonCardContent,
-  IonButton,
-  IonText,
-} from '@ionic/angular';
+import { IonCard, IonCardHeader, IonCardTitle, IonInput, IonItem, IonCardSubtitle, IonCardContent, IonButton, IonText, IonImg } from '@ionic/angular';
+
 import { Circulo } from '../../models/circulo';
 
 
@@ -18,6 +9,7 @@ import { Circulo } from '../../models/circulo';
   selector: 'app-circulo',
   templateUrl: './circulo.component.html',
   styleUrls: ['./circulo.component.scss'],
+  standalone: true,
   imports: [
     IonText,
     IonButton,
@@ -29,7 +21,8 @@ import { Circulo } from '../../models/circulo';
     IonCardHeader,
     IonCard,
     FormsModule,
-  ],
+    IonImg
+],
 })
 export class CirculoComponent {
   
@@ -38,7 +31,7 @@ export class CirculoComponent {
   
   constructor() {}
 
-  calcularPerimetro() {
+  calcularPerimetro(): void {
     if (this.radio !== null && this.radio > 0) {
       const circulo = new Circulo(this.radio);
       this.perimetro = circulo.calcularPerimetro();

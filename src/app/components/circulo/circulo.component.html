@@ -5,15 +5,16 @@
   </ion-card-header>
 
   <ion-card-content>
-    <p>El perímetro de un círculo es la longitud de la línea que forma su borde ($p = 2 \cdot \pi \cdot r$).</p>
+    <p>El perímetro de un círculo es la longitud de la línea que forma su borde (p = 2 · π · r).</p>
+    <ion-img src="assets/icon/circulo.png" alt="Circulo"></ion-img>
 
     <ion-item>
       <ion-input
         type="number"
-        label="Radio (cm)"
+        label="Perimetro (cm)"
         labelPlacement="floating"
-        placeholder="Ingrese el radio"
-        [(ngModel)]="radio">
+        placeholder="Ingrese el radio del círculo"
+        [(ngModel)]="perimetro">
       </ion-input>
     </ion-item>
 

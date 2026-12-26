@@ -1,1 +1,61 @@
-<p>triangulo works!</p>
+<form [formGroup]="formulario" (ngSubmit)="calcularPerimetro()">
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Triángulo</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+        <p>El perímetro de un triángulo es la suma de las longitudes de sus tres lados (p = a + b + c).</p>
+        <ion-img src="assets/icon/triangulo.png" alt="Triangulo"></ion-img>
+      <ion-item>
+        <ion-input
+          type="number"
+          inputmode="decimal"
+          step="any"
+          label="Lado A"
+          labelPlacement="floating"
+          formControlName="ladoA">
+        </ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-input
+          type="number"
+          inputmode="decimal"
+          step="any"
+          label="Lado B"
+          labelPlacement="floating"
+          formControlName="ladoB">
+        </ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-input
+          type="number"
+          inputmode="decimal"
+          step="any"
+          label="Lado C"
+          labelPlacement="floating"
+          formControlName="ladoC">
+        </ion-input>
+      </ion-item>
+
+      <div class="button-container">
+        <ion-button expand="block" (click)="calcularPerimetro()" [disabled]="formulario.invalid">
+          Calcular Perímetro
+        </ion-button>
+      </div>
+
+      @if (perimetro !== null) {
+        <!-- <div class="result-container">
+          <p>Perímetro: {{ perimetro }}</p>
+        </div> -->
+        <ion-text color="primary">
+          <p class="ion-margin-top">
+            El perímetro es <strong>{{ perimetro.toFixed(2) }} cm</strong>
+          </p>
+        </ion-text>
+      }
+    </ion-card-content>
+  </ion-card>
+</form>
