@@ -10,6 +10,7 @@ export class Circulo extends FiguraGeometrica {
     }
 
     override calcularPerimetro(): number {
+        console.log(`Calculando el perímetro del círculo con radio ${this._radio}`);
         return 2 * Math.PI * this._radio;
     }
 }

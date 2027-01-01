@@ -32,8 +32,10 @@ export class CirculoComponent {
   constructor() {}
 
   calcularPerimetro(): void {
+    console.log(`Valor del radio ingresado: ${this.radio}`);
     if (this.radio !== null && this.radio > 0) {
       const circulo = new Circulo(this.radio);
+      console.log(`Radio ingresado: ${this.radio}`); 
       this.perimetro = circulo.calcularPerimetro();
     } else {
       this.perimetro = null;
